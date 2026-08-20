@@ -1,4 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_final_project/pages/Screen2.dart';
+import 'package:flutter_final_project/pages/Splash_screen.dart';
+import 'pages/Splash_screen.dart';
+
 
 void main() {
   runApp(const MyApp());
@@ -30,7 +34,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const MyHomePage(title: 'Flutter Demo Home Page'),
+      home: Screen2(),
     );
   }
 }
