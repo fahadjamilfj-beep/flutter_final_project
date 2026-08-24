@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_final_project/pages/Screen2.dart';
-import 'package:flutter_final_project/pages/Splash_screen.dart';
-import 'pages/Splash_screen.dart';
+import 'package:flutter_final_project/pages/login.dart';
 
 
 void main() {
@@ -34,7 +32,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: Screen2(),
+      home: LOGINN(),
     );
   }
 }
